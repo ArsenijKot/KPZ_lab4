@@ -1,0 +1,14 @@
+C:\Users\ADMIN\source\repos\lab4 kpz\task3\bin\Debug\net8.0\task3.exe
+C:\Users\ADMIN\source\repos\lab4 kpz\task3\bin\Debug\net8.0\task3.deps.json
+C:\Users\ADMIN\source\repos\lab4 kpz\task3\bin\Debug\net8.0\task3.runtimeconfig.json
+C:\Users\ADMIN\source\repos\lab4 kpz\task3\bin\Debug\net8.0\task3.dll
+C:\Users\ADMIN\source\repos\lab4 kpz\task3\bin\Debug\net8.0\task3.pdb
+C:\Users\ADMIN\source\repos\lab4 kpz\task3\obj\Debug\net8.0\task3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\source\repos\lab4 kpz\task3\obj\Debug\net8.0\task3.AssemblyInfoInputs.cache
+C:\Users\ADMIN\source\repos\lab4 kpz\task3\obj\Debug\net8.0\task3.AssemblyInfo.cs
+C:\Users\ADMIN\source\repos\lab4 kpz\task3\obj\Debug\net8.0\task3.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\lab4 kpz\task3\obj\Debug\net8.0\task3.dll
+C:\Users\ADMIN\source\repos\lab4 kpz\task3\obj\Debug\net8.0\refint\task3.dll
+C:\Users\ADMIN\source\repos\lab4 kpz\task3\obj\Debug\net8.0\task3.pdb
+C:\Users\ADMIN\source\repos\lab4 kpz\task3\obj\Debug\net8.0\task3.genruntimeconfig.cache
+C:\Users\ADMIN\source\repos\lab4 kpz\task3\obj\Debug\net8.0\ref\task3.dll
